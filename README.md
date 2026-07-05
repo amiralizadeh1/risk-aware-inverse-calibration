@@ -6,13 +6,13 @@ portfolio project for job applications.
 
 ## Problem
 
-Given noisy observations \((x_i, y_i)\), estimate parameters of:
+Given noisy observations $(x_i, y_i)$, estimate the parameters of the nonlinear model:
 
-\[
-y = a \cdot e^{-bx} + c
-\]
+$$
+y = a \cdot e^{-b x} + c
+$$
 
-Then quantify uncertainty and assess operational risk at a target operating point.
+The objective is then to quantify parameter uncertainty and assess operational risk at a target operating point.
 
 ## Features
 
